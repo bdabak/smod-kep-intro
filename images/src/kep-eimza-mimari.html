@@ -1,0 +1,56 @@
+<!doctype html><html lang="tr"><head><meta charset="utf-8"><meta name="size" content="1200x500"><link rel="stylesheet" href="_shared.css">
+<style>
+.wrap { width: 100%; height: 100%; display: grid; grid-template-columns: 250px 1fr 250px; gap: 60px; align-items: center; padding: 10px 6px 0; }
+.colh { font-size: 11px; letter-spacing: .1em; text-transform: uppercase; color: var(--navy-300); font-weight: 700; margin-bottom: 12px; }
+.src { display: flex; flex-direction: column; gap: 12px; }
+.s { display: flex; align-items: center; gap: 12px; background: rgba(255,255,255,.06); border: 1px solid rgba(255,255,255,.14); border-radius: 14px; padding: 13px 14px; }
+.s .ibox { background: rgba(111,176,255,.16); color: var(--sap-300); }
+.s b { display: block; font-size: 14px; }
+.s small { font-size: 11px; color: var(--navy-200); }
+.hub { position: relative; background: #fff; color: var(--ink); border-radius: 20px; padding: 22px 24px 20px; box-shadow: 0 30px 70px -20px rgba(0,0,0,.55); }
+.hub .top { display: flex; align-items: center; gap: 12px; margin-bottom: 4px; }
+.hub .top .t { font-size: 18px; font-weight: 750; }
+.hub .top .p { font-size: 12px; color: var(--muted); }
+.hub .ibox { width: 42px; height: 42px; border-radius: 12px; background: var(--navy-900); color: #fff; }
+.hub .ibox [data-icon] { width: 22px; height: 22px; }
+.svc { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin-top: 16px; }
+.svc div { display: flex; align-items: center; gap: 10px; background: var(--navy-50); border-radius: 12px; padding: 11px 12px; font-size: 13px; font-weight: 650; }
+.svc .ibox { width: 30px; height: 30px; border-radius: 9px; background: #fff; color: var(--sap-600); }
+.svc .ibox [data-icon] { width: 16px; height: 16px; }
+.part { display: flex; align-items: center; justify-content: space-between; margin-top: 16px; padding-top: 14px; border-top: 1px solid var(--line); font-size: 11.5px; color: var(--muted); }
+.part img { height: 22px; }
+.arrows { position: absolute; inset: 0; pointer-events: none; }
+.dst .s .ibox { background: rgba(34,165,90,.18); color: #7fe0a6; }
+.flow { position: absolute; top: 50%; height: 2px; width: 60px; background: linear-gradient(90deg, rgba(111,176,255,.2), var(--sap-300)); }
+.flow::after { content: ""; position: absolute; right: -2px; top: -4px; border: 5px solid transparent; border-left: 7px solid var(--sap-300); }
+.flow.l { left: -60px; } .flow.r { right: -60px; }
+.brand { position: absolute; left: 40px; top: 34px; display: flex; align-items: center; gap: 10px; }
+.brand img { height: 26px; }
+</style></head><body>
+<div class="canvas dark"><div class="blob b1"></div><div class="blob b2"></div>
+<div class="wrap">
+  <div><div class="colh">SAP ve uygulamalarınız</div><div class="src">
+    <div class="s"><div class="ibox"><span data-icon="monitor"></span></div><div><b>SAP GUI</b><small>Raporlar ve çıktılar</small></div></div>
+    <div class="s"><div class="ibox"><span data-icon="layout-dashboard"></span></div><div><b>SAP Fiori</b><small>Toplu gönderim ve takip</small></div></div>
+    <div class="s"><div class="ibox"><span data-icon="cloud"></span></div><div><b>SAP BTP</b><small>Bulut ve entegrasyon</small></div></div>
+    <div class="s"><div class="ibox"><span data-icon="globe"></span></div><div><b>Web portalları</b><small>JavaScript tabanlı</small></div></div>
+  </div></div>
+  <div class="hub">
+    <div class="flow l"></div><div class="flow r"></div>
+    <div class="top"><div class="ibox"><span data-icon="shield-check"></span></div><div><div class="t">TÜRKKEP Integration Suite</div><div class="p">Tek altyapı, tüm KEP ve e-imza hizmetleri</div></div></div>
+    <div class="svc">
+      <div><span class="ibox"><span data-icon="mail-check"></span></span>KEP gönderimi</div>
+      <div><span class="ibox"><span data-icon="signature"></span></span>E-imza</div>
+      <div><span class="ibox"><span data-icon="smartphone"></span></span>Mobil imza</div>
+      <div><span class="ibox"><span data-icon="file-search"></span></span>Delil sorgulama</div>
+      <div><span class="ibox"><span data-icon="badge-check"></span></span>İmza doğrulama</div>
+      <div><span class="ibox"><span data-icon="user-round-plus"></span></span>KEP hesap işlemleri</div>
+    </div>
+    <div class="part"><img src="assets/smod-logo.svg" alt=""><span>TÜRKKEP çözüm ortağı</span></div>
+  </div>
+  <div class="dst"><div class="colh">Alıcılar</div><div class="src">
+    <div class="s"><div class="ibox"><span data-icon="users-round"></span></div><div><b>Çalışanlar</b><small>Bordro, puantaj, duyuru</small></div></div>
+    <div class="s"><div class="ibox"><span data-icon="building-2"></span></div><div><b>Tedarikçiler</b><small>Mutabakat ve sözleşme</small></div></div>
+    <div class="s"><div class="ibox"><span data-icon="landmark"></span></div><div><b>Bankalar ve kurumlar</b><small>Talimat ve doğrulama</small></div></div>
+  </div></div>
+</div></div></body></html>

@@ -1,0 +1,46 @@
+<!doctype html><html lang="tr"><head><meta charset="utf-8"><meta name="size" content="1200x600"><link rel="stylesheet" href="_shared.css">
+<style>
+.wrap { display: grid; grid-template-columns: 300px 160px 1fr; align-items: center; width: 100%; height: 100%; }
+.stack { position: relative; height: 380px; }
+.pg { position: absolute; width: 230px; height: 300px; background: #fff; border-radius: 10px; border: 1px solid var(--line); box-shadow: 0 16px 30px -18px rgba(11,31,58,.35); padding: 18px; }
+.pg:nth-child(1) { left: 36px; top: 0; transform: rotate(-6deg); opacity: .6; }
+.pg:nth-child(2) { left: 18px; top: 18px; transform: rotate(-3deg); opacity: .85; }
+.pg:nth-child(3) { left: 0; top: 38px; }
+.pg .ln { height: 7px; border-radius: 4px; background: #e8edf3; margin-bottom: 9px; }
+.pg .tc { font-size: 10.5px; color: var(--muted); margin: 10px 0 12px; }
+.pg .tc b { color: var(--ink); background: #fff3c4; padding: 1px 4px; border-radius: 3px; }
+.pg .lg { height: 16px; margin-bottom: 14px; }
+.file { position: absolute; left: 0; bottom: -2px; display: flex; gap: 10px; align-items: center; background: #fff; border: 1px solid var(--line); border-radius: 12px; padding: 10px 14px; box-shadow: 0 14px 30px -20px rgba(11,31,58,.4); }
+.file .pdf { width: 28px; height: 34px; border-radius: 5px; background: #e5483f; color: #fff; font-size: 9px; font-weight: 800; display: grid; place-items: center; }
+.file small { display: block; color: var(--muted); font-size: 11px; }
+.mid { display: flex; flex-direction: column; align-items: center; gap: 10px; color: var(--sap-600); }
+.mid .ibox { width: 54px; height: 54px; border-radius: 16px; }
+.mid .ibox [data-icon] { width: 26px; height: 26px; }
+.mid small { font-size: 11.5px; text-align: center; color: var(--muted); font-weight: 600; }
+.arrow { width: 120px; height: 2px; background: linear-gradient(90deg, transparent, var(--sap-300)); }
+.list { display: flex; flex-direction: column; gap: 12px; width: 600px; justify-self: end; }
+.emp { display: flex; align-items: center; gap: 14px; background: #fff; border: 1px solid var(--line); border-radius: 14px; padding: 12px 16px; box-shadow: 0 12px 24px -20px rgba(11,31,58,.4); }
+.emp .av { width: 36px; height: 36px; font-size: 12px; }
+.emp .nm { font-weight: 700; font-size: 13.5px; }
+.emp .ad { font-size: 11.5px; color: var(--muted); }
+.thumbs { margin-left: auto; display: flex; gap: 6px; align-items: center; }
+.th { width: 30px; height: 38px; border-radius: 4px; border: 1px solid var(--line); background: repeating-linear-gradient(180deg, #fff 0 6px, #e8edf3 6px 8px); background-clip: content-box; padding: 6px 5px; position: relative; }
+.pages { font-size: 11px; color: var(--muted); font-weight: 600; margin-right: 4px; }
+.emp .badge { margin-left: 14px; }
+</style></head><body>
+<div class="canvas light"><div class="blob b1"></div><div class="blob b2"></div>
+<div class="wrap">
+  <div class="stack">
+    <div class="pg"><img class="lg" src="assets/smod-logo.svg"><div class="ln"></div><div class="ln" style="width:70%"></div></div>
+    <div class="pg"><img class="lg" src="assets/smod-logo.svg"><div class="ln"></div><div class="ln" style="width:70%"></div></div>
+    <div class="pg"><img class="lg" src="assets/smod-logo.svg"><div style="font-weight:700;font-size:12px;margin-bottom:6px">KASIM 2026 PUANTAJ CETVELİ</div><div class="tc">T.C. Kimlik No: <b>67598396700</b></div><div class="ln"></div><div class="ln" style="width:80%"></div><div class="ln"></div><div class="ln" style="width:60%"></div><div class="ln"></div><div class="ln" style="width:75%"></div><div class="ln"></div><div class="ln" style="width:50%"></div></div>
+    <div class="file"><div class="pdf">PDF</div><div><b>Puantaj_Kasim_2026.pdf</b><small>5 sayfa · 4 çalışan</small></div></div>
+  </div>
+  <div class="mid"><div class="arrow"></div><div class="ibox"><span data-icon="scan-text"></span></div><small>Sayfalar okunur,<br>numaraya göre ayrılır</small><div class="arrow"></div></div>
+  <div class="list">
+    <div class="emp"><span class="av c1">AK</span><div><div class="nm">Ayşe Korkmaz</div><div class="ad">ayse.korkmaz@hs03.kep.tr</div></div><div class="thumbs"><span class="pages">s. 1</span><div class="th"></div></div><span class="badge green">Gönderilebilir</span></div>
+    <div class="emp"><span class="av c4">SY</span><div><div class="nm">Serkan Yılmaz</div><div class="ad">serkan.yilmaz@hs03.kep.tr</div></div><div class="thumbs"><span class="pages">s. 2–3</span><div class="th"></div><div class="th"></div></div><span class="badge green">Gönderilebilir</span></div>
+    <div class="emp"><span class="av c2">OÇ</span><div><div class="nm">Onur Çelik</div><div class="ad">onur.celik@hs03.kep.tr</div></div><div class="thumbs"><span class="pages">s. 4</span><div class="th"></div></div><span class="badge green">Gönderilebilir</span></div>
+    <div class="emp"><span class="av c3">SA</span><div><div class="nm">Selin Aydın</div><div class="ad">selin.aydin@hs03.kep.tr</div></div><div class="thumbs"><span class="pages">s. 5</span><div class="th"></div></div><span class="badge green">Gönderilebilir</span></div>
+  </div>
+</div></div></body></html>

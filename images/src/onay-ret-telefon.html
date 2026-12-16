@@ -1,0 +1,79 @@
+<!doctype html><html lang="tr"><head><meta charset="utf-8"><meta name="size" content="1200x700"><link rel="stylesheet" href="_shared.css">
+<style>
+.phones { display: flex; align-items: center; gap: 18px; }
+.ax { color: var(--sap-300); display: flex; }
+.ax [data-icon] { width: 26px; height: 26px; }
+.hdr { display: flex; align-items: center; gap: 10px; padding: 4px 18px 12px; border-bottom: 1px solid #e6ebf1; background: #fff; }
+.hdr img { height: 18px; }
+.pg { padding: 16px; display: flex; flex-direction: column; flex: 1; }
+.pg.mid { justify-content: center; }
+.hic { width: 46px; height: 46px; border-radius: 14px; display: grid; place-items: center; background: var(--sap-50); color: var(--sap-600); }
+.hic [data-icon] { width: 24px; height: 24px; }
+.hic.ok { background: var(--green-bg); color: var(--green); border-radius: 50%; margin: 0 auto; width: 54px; height: 54px; }
+.hic.ok [data-icon] { width: 28px; height: 28px; }
+h3 { font-size: 17px; font-weight: 750; margin-top: 12px; }
+.d { font-size: 12px; color: var(--muted); margin-top: 6px; line-height: 1.5; }
+.fld { font-size: 11px; color: var(--ink); font-weight: 650; margin: 16px 0 6px; }
+.code { display: grid; grid-template-columns: repeat(6, 1fr); gap: 6px; }
+.code span { height: 40px; border: 1px solid #d7dee7; border-radius: 9px; background: #fff; display: grid; place-items: center; font-size: 18px; font-weight: 700; color: var(--navy-900); }
+.code span.cur { border-color: var(--sap-500); box-shadow: 0 0 0 3px var(--sap-100); }
+.go { margin-top: 16px; width: 100%; }
+.go.navy { background: var(--navy-800); border-color: var(--navy-800); color: #fff; }
+.info { background: #f7f9fc; border: 1px solid #e6ebf1; border-radius: 12px; padding: 4px 12px; margin-top: 14px; }
+.ta { height: 70px; border: 1.5px solid var(--sap-500); border-radius: 10px; background: #fff; padding: 10px 12px; font-size: 12.5px; }
+.cnt { text-align: right; font-size: 10px; color: var(--muted); margin-top: 4px; }
+.note { font-size: 10.5px; color: var(--muted); line-height: 1.45; margin-top: 10px; }
+.two { display: grid; grid-template-columns: 1fr 1.4fr; gap: 8px; margin-top: 12px; }
+.center { text-align: center; }
+</style></head><body>
+<div class="canvas light"><div class="blob b1"></div><div class="blob b2"></div>
+<div class="phones">
+  <div class="phone"><div class="scr"><div class="notch"></div><div class="status"><span>09:41</span><span class="ic"><span></span><span></span></span></div>
+    <div class="hdr"><img src="assets/smod-logo.svg" alt=""></div>
+    <div class="pg mid">
+      <div class="m-card">
+        <div class="hic"><span data-icon="shield-check"></span></div>
+        <h3>Belgeyi Onayla</h3>
+        <div class="d">Devam etmek için KEP iletinizde yer alan 6 haneli doğrulama kodunu girin.</div>
+        <div class="fld">Doğrulama kodu</div>
+        <div class="code"><span>4</span><span>8</span><span>2</span><span>9</span><span>1</span><span class="cur">7</span></div>
+        <span class="btn lg go navy">Devam Et</span>
+      </div>
+    </div></div></div>
+  <div class="ax"><span data-icon="chevron-right"></span></div>
+  <div class="phone"><div class="scr"><div class="notch"></div><div class="status"><span>09:42</span><span class="ic"><span></span><span></span></span></div>
+    <div class="hdr"><img src="assets/smod-logo.svg" alt=""></div>
+    <div class="pg">
+      <div class="m-card">
+        <h3 style="margin-top:0">Belgeyi Onayla</h3>
+        <div class="d">Belge bilgilerini kontrol ederek yanıtınızı verin.</div>
+        <div class="info">
+          <div class="kv"><span>Belge</span><b>Ücret Bordrosu</b></div>
+          <div class="kv"><span>Dönem</span><b>Kasım 2026</b></div>
+          <div class="kv"><span>Şirket</span><b>SMOD Bilişim A.Ş.</b></div>
+          <div class="kv"><span>Çalışan</span><b>Ay*** As***</b></div>
+        </div>
+        <div class="fld">Yorumunuz (isteğe bağlı)</div>
+        <div class="ta">Bilgiler doğrudur.</div>
+        <div class="cnt">18 / 500</div>
+        <div class="note">Yanıtınız kaydedildikten sonra değiştirilemez ve bu bağlantı kapanır.</div>
+        <div class="two"><span class="btn lg out-red">Reddet</span><span class="btn green lg"><span data-icon="circle-check"></span>Onayla</span></div>
+      </div>
+    </div></div></div>
+  <div class="ax"><span data-icon="chevron-right"></span></div>
+  <div class="phone"><div class="scr"><div class="notch"></div><div class="status"><span>09:42</span><span class="ic"><span></span><span></span></span></div>
+    <div class="hdr"><img src="assets/smod-logo.svg" alt=""></div>
+    <div class="pg mid">
+      <div class="m-card center">
+        <div class="hic ok"><span data-icon="circle-check"></span></div>
+        <h3>Belge Onaylandı</h3>
+        <div class="d">Yanıtınız 30 Kasım 2026 09:42'de kaydedildi. Bu sayfayı kapatabilirsiniz.</div>
+        <div class="info" style="text-align:left">
+          <div class="kv"><span>Belge</span><b>Ücret Bordrosu</b></div>
+          <div class="kv"><span>Dönem</span><b>Kasım 2026</b></div>
+          <div class="kv"><span>Yanıt</span><b class="ok-t">Onaylandı</b></div>
+        </div>
+      </div>
+    </div></div></div>
+</div>
+</div></body></html>

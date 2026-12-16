@@ -1,0 +1,82 @@
+<!doctype html><html lang="tr"><head><meta charset="utf-8"><meta name="size" content="1200x690"><link rel="stylesheet" href="_shared.css">
+<style>
+.cards { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; }
+.sc .t1 { font-weight: 700; font-size: 14px; }
+.sc .t2 { font-size: 11px; color: var(--muted); margin-top: 2px; }
+.sc .big { display: flex; align-items: baseline; gap: 6px; margin: 14px 0 8px; }
+.sc .big b { font-size: 26px; font-weight: 700; }
+.sc .big .pc { margin-left: auto; font-weight: 700; color: var(--sap-600); font-size: 13px; }
+.sc .big .pc.done { color: var(--green); }
+.sc .foot { display: flex; align-items: center; gap: 8px; margin-top: 12px; padding-top: 10px; border-top: 1px solid #eef1f5; font-size: 11.5px; color: var(--muted); }
+.sc .foot .lnk { margin-left: auto; color: var(--sap-600); font-weight: 600; }
+.sc .foot [data-icon] { width: 13px; height: 13px; }
+.busy { color: var(--orange); font-weight: 600; display: inline-flex; gap: 4px; align-items: center; }
+.search { height: 32px; border: 1px solid var(--line); border-radius: 8px; background: #fff; width: 420px; display: flex; align-items: center; padding: 0 12px; color: #98a6b5; font-size: 12px; gap: 8px; }
+.search [data-icon] { width: 14px; height: 14px; margin-left: auto; color: var(--muted); }
+</style></head><body>
+<div class="canvas light"><div class="blob b1"></div><div class="blob b2"></div>
+<div class="win"><div class="win-bar"><i></i><i></i><i></i><div class="url"><span data-icon="lock"></span>KEP Bordro Gönderimleri</div></div>
+<div class="win-body">
+  <div class="app-head">
+    <div class="app-ico"><span data-icon="mail-check"></span></div>
+    <div><div class="app-title">KEP Bordro Gönderimleri</div><div class="app-sub">6 gönderim · 2 açık · 1 hazırlanıyor</div></div>
+    <div class="spacer"></div>
+    <span class="chip ok"><span data-icon="signature"></span>İmza servisi etkin</span>
+    <span class="chip live">Canlı</span>
+    <span class="btn"><span data-icon="history"></span>Gönderim geçmişi</span>
+    <span class="btn primary"><span data-icon="plus"></span>Yeni Gönderim</span>
+  </div>
+  <div class="pad">
+    <div class="row" style="margin-bottom:14px">
+      <div class="search">Açıklama, dönem veya oluşturan<span data-icon="search"></span></div>
+      <span class="chip on">Tümü <b>6</b></span><span class="chip">Hazırlanıyor <b>1</b></span><span class="chip">Açık <b>2</b></span><span class="chip">Tamamlandı <b>3</b></span>
+    </div>
+    <div class="cards">
+      <div class="card sc">
+        <div class="row"><div class="t1">Kasım 2026 Bordrosu</div><div class="spacer"></div><span class="badge blue">Açık</span></div>
+        <div class="t2">Kasım 2026 · Ayşe Yılmaz · 2 Ara 2026</div>
+        <div class="big"><b>412</b><span class="muted">/ 486 gönderildi</span><span class="pc">%85</span></div>
+        <div class="bar"><span class="g" style="width:85%"></span><span class="b" style="width:9%"></span></div>
+        <div class="legend" style="margin-top:12px"><div><i class="dot g"></i>Gönderilen<b>412</b></div><div><i class="dot b"></i>İmzalı<b>44</b></div><div><i class="dot n"></i>İmzasız<b>24</b></div><div><i class="dot r"></i>Hata<b>6</b></div></div>
+        <div class="foot"><span data-icon="layers"></span>4 grup<span class="busy"><span data-icon="user-round"></span>1 grup işleniyor</span><span class="lnk">Detay ›</span></div>
+      </div>
+      <div class="card sc">
+        <div class="row"><div class="t1">Kasım 2026 Ek Ödeme</div><div class="spacer"></div><span class="badge orange">Hazırlanıyor</span></div>
+        <div class="t2">Kasım 2026 · Mehmet Kaya · 4 Ara 2026</div>
+        <div class="big"><b>0</b><span class="muted">/ 38 gönderildi</span><span class="pc">%0</span></div>
+        <div class="bar"><span class="b" style="width:46%;opacity:.35"></span></div>
+        <div class="legend" style="margin-top:12px"><div><i class="dot g"></i>Gönderilen<b>0</b></div><div><i class="dot b"></i>İmzalı<b>0</b></div><div><i class="dot n"></i>İmzasız<b>38</b></div><div><i class="dot r"></i>Hata<b>0</b></div></div>
+        <div class="foot"><span data-icon="loader"></span>Bordrolar hazırlanıyor<span class="lnk">Detay ›</span></div>
+      </div>
+      <div class="card sc">
+        <div class="row"><div class="t1">Ekim 2026 Bordrosu</div><div class="spacer"></div><span class="badge green">Tamamlandı</span></div>
+        <div class="t2">Ekim 2026 · Ayşe Yılmaz · 3 Kas 2026</div>
+        <div class="big"><b>479</b><span class="muted">/ 479 gönderildi</span><span class="pc done">%100</span></div>
+        <div class="bar"><span class="g" style="width:100%"></span></div>
+        <div class="legend" style="margin-top:12px"><div><i class="dot g"></i>Gönderilen<b>479</b></div><div><i class="dot b"></i>İmzalı<b>0</b></div><div><i class="dot n"></i>İmzasız<b>0</b></div><div><i class="dot r"></i>Hata<b>0</b></div></div>
+        <div class="foot"><span data-icon="layers"></span>4 grup<span class="lnk">Detay ›</span></div>
+      </div>
+      <div class="card sc">
+        <div class="row"><div class="t1">Eylül 2026 Bordrosu</div><div class="spacer"></div><span class="badge green">Tamamlandı</span></div>
+        <div class="t2">Eylül 2026 · Can Demir · 2 Eki 2026</div>
+        <div class="big"><b>474</b><span class="muted">/ 474 gönderildi</span><span class="pc done">%100</span></div>
+        <div class="bar"><span class="g" style="width:100%"></span></div>
+        <div class="foot"><span data-icon="layers"></span>4 grup<span class="lnk">Detay ›</span></div>
+      </div>
+      <div class="card sc">
+        <div class="row"><div class="t1">Eylül 2026 Fark Bordrosu</div><div class="spacer"></div><span class="badge blue">Açık</span></div>
+        <div class="t2">Eylül 2026 · Mehmet Kaya · 9 Eki 2026</div>
+        <div class="big"><b>11</b><span class="muted">/ 12 gönderildi</span><span class="pc">%92</span></div>
+        <div class="bar"><span class="g" style="width:92%"></span></div>
+        <div class="foot"><span data-icon="layers"></span>1 grup<span class="lnk">Detay ›</span></div>
+      </div>
+      <div class="card sc">
+        <div class="row"><div class="t1">Ağustos 2026 Bordrosu</div><div class="spacer"></div><span class="badge green">Tamamlandı</span></div>
+        <div class="t2">Ağustos 2026 · Ayşe Yılmaz · 2 Eyl 2026</div>
+        <div class="big"><b>468</b><span class="muted">/ 468 gönderildi</span><span class="pc done">%100</span></div>
+        <div class="bar"><span class="g" style="width:100%"></span></div>
+        <div class="foot"><span data-icon="layers"></span>4 grup<span class="lnk">Detay ›</span></div>
+      </div>
+    </div>
+  </div>
+</div></div></div></body></html>

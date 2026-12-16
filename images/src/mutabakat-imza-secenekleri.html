@@ -1,0 +1,68 @@
+<!doctype html><html lang="tr"><head><meta charset="utf-8"><meta name="size" content="1200x680"><link rel="stylesheet" href="_shared.css">
+<style>
+.ptop { height: 58px; background: var(--navy-900); color: #fff; display: flex; align-items: center; gap: 14px; padding: 0 26px; }
+.ptop img { height: 22px; }
+.ptop .sep { width: 1px; height: 22px; background: rgba(255,255,255,.25); }
+.ptop .t { font-weight: 650; font-size: 14px; }
+.ptop .u { margin-left: auto; display: flex; align-items: center; gap: 10px; font-size: 12px; color: var(--navy-200); }
+.ptop .u .av { background: var(--sap-500); color: #fff; }
+.stp { display: flex; align-items: center; gap: 10px; padding: 16px 26px 0; font-size: 12.5px; font-weight: 650; color: var(--muted); }
+.stp .s { display: flex; align-items: center; gap: 8px; }
+.stp .s i { width: 22px; height: 22px; border-radius: 50%; display: grid; place-items: center; font-style: normal; font-size: 11px; background: #e6ebf1; color: var(--muted); }
+.stp .s.d i { background: #22a55a; color: #fff; }
+.stp .s.a { color: var(--ink); }
+.stp .s.a i { background: var(--sap-500); color: #fff; }
+.stp .ln { width: 40px; height: 2px; background: #d7dde5; }
+.body { padding: 16px 26px; }
+.h { font-size: 15px; font-weight: 750; }
+.sub { font-size: 12px; color: var(--muted); margin-top: 3px; }
+.big { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; margin-top: 14px; }
+.bo { display: flex; gap: 14px; align-items: center; padding: 16px; border: 1.5px solid var(--line); border-radius: 14px; background: #fff; }
+.bo.on { border-color: var(--sap-500); background: #f5f9ff; box-shadow: 0 0 0 3px var(--sap-100); }
+.bo .n { font-weight: 700; font-size: 14px; }
+.bo .p { font-size: 12px; color: var(--muted); margin-top: 2px; }
+.split { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; margin-top: 14px; }
+.grp .gh { display: flex; align-items: center; gap: 8px; font-weight: 700; font-size: 13px; margin-bottom: 10px; }
+.grp .gh .r { width: 16px; height: 16px; border-radius: 50%; border: 2px solid #c3ccd8; }
+.grp.on .gh .r { border: 5px solid var(--sap-500); }
+.m { display: flex; align-items: center; gap: 12px; padding: 11px 12px; border: 1px solid var(--line); border-radius: 12px; background: #fff; margin-top: 8px; }
+.m .n { font-weight: 650; }
+.m .p { font-size: 11.5px; color: var(--muted); }
+.m.on { border-color: var(--sap-500); background: #f5f9ff; }
+.m .ck { margin-left: auto; color: var(--sap-600); }
+.ibox.gray { background: #eef1f5; color: var(--muted); }
+.signer { display: flex; align-items: center; gap: 10px; padding: 9px 0; border-bottom: 1px solid #eef1f5; }
+.signer:last-child { border-bottom: 0; }
+.signer .n { font-weight: 650; }
+.foot { display: flex; justify-content: flex-end; gap: 10px; margin-top: 16px; }
+</style></head><body>
+<div class="canvas light"><div class="blob b1"></div><div class="blob b2"></div>
+<div class="win"><div class="win-bar"><i></i><i></i><i></i><div class="url"><span data-icon="lock"></span>Mutabakat Portalı</div></div>
+<div class="win-body">
+  <div class="ptop"><img src="assets/smod-logo-white.svg" alt=""><span class="sep"></span><span class="t">Mutabakat Portalı</span>
+    <div class="u">Örnek Tedarik A.Ş.<span class="av">ÖT</span></div></div>
+  <div class="stp"><span class="s d"><i>✓</i>Yanıt</span><span class="ln"></span><span class="s a"><i>2</i>İmza</span><span class="ln"></span><span class="s"><i>3</i>Gönderim</span></div>
+  <div class="body">
+    <div class="h">İmza yöntemini seçin</div>
+    <div class="sub">Onayladığınız mutabakat formunu imzalayarak firmaya geri iletin.</div>
+    <div class="big">
+      <div class="bo on"><div class="ibox navy"><span data-icon="pen-line"></span></div><div><div class="n">Dijital İmza</div><div class="p">Belge portalda elektronik olarak imzalanır.</div></div></div>
+      <div class="bo"><div class="ibox gray"><span data-icon="upload"></span></div><div><div class="n">Islak İmzalı Belge</div><div class="p">Çıktı alınıp imzalanan belge taranarak yüklenir.</div></div></div>
+    </div>
+    <div class="split">
+      <div class="card grp on">
+        <div class="gh"><span class="r"></span>Tek imza</div>
+        <div class="m on"><div class="ibox"><span data-icon="credit-card"></span></div><div><div class="n">E-imza kartı</div><div class="p">Nitelikli elektronik sertifika ile</div></div><span class="ck" data-icon="circle-check"></span></div>
+        <div class="m"><div class="ibox purple"><span data-icon="smartphone"></span></div><div><div class="n">Mobil imza</div><div class="p">Onay telefondan verilir</div></div></div>
+        <div class="m"><div class="ibox orange"><span data-icon="file-up"></span></div><div><div class="n">Harici e-imza</div><div class="p">Başka bir uygulamada imzalanan belge yüklenir</div></div></div>
+      </div>
+      <div class="card grp">
+        <div class="gh"><span class="r"></span>Birden fazla imza</div>
+        <div class="sub" style="margin:-4px 0 6px">Belgeyi yetkililer sırayla imzalar.</div>
+        <div class="signer"><span class="av c1">MK</span><div><div class="n">Mehmet Kaya</div><div class="small muted">Mali İşler Müdürü</div></div><div class="spacer"></div><span class="badge green">İmzaladı</span></div>
+        <div class="signer"><span class="av c4">ZD</span><div><div class="n">Zeynep Demir</div><div class="small muted">Genel Müdür</div></div><div class="spacer"></div><span class="badge orange">Bekliyor</span></div>
+      </div>
+    </div>
+    <div class="foot"><span class="btn lg">Geri</span><span class="btn primary lg"><span data-icon="pen-line"></span>İmzala ve Gönder</span></div>
+  </div>
+</div></div></div></body></html>

@@ -1,0 +1,69 @@
+<!doctype html><html lang="tr"><head><meta charset="utf-8"><meta name="size" content="1200x670"><link rel="stylesheet" href="_shared.css">
+<style>
+.ptop { height: 54px; background: #fff; border-bottom: 1px solid var(--line); display: flex; align-items: center; gap: 14px; padding: 0 26px; }
+.ptop img { height: 20px; }
+.ptop .sep { width: 1px; height: 20px; background: var(--line); }
+.ptop .t { font-weight: 650; font-size: 14px; color: var(--navy-800); }
+.body { display: grid; grid-template-columns: 330px 1fr; gap: 18px; padding: 20px 26px; align-items: start; }
+.st { text-align: center; padding: 20px 16px; }
+.st .i { width: 50px; height: 50px; border-radius: 15px; display: grid; place-items: center; margin: 0 auto; color: #fff; background: linear-gradient(135deg, #1bb26b, #0d8a4f); }
+.st .i [data-icon] { width: 26px; height: 26px; }
+.st h3 { font-size: 17px; font-weight: 800; margin-top: 10px; }
+.st .code { display: inline-block; margin-top: 8px; font-size: 11.5px; padding: 4px 10px; border-radius: 8px; background: #e9eef5; color: var(--navy-800); }
+.st .kv { text-align: left; }
+.h { font-size: 15px; font-weight: 750; }
+.sub { font-size: 12px; color: var(--muted); margin-top: 3px; }
+.drop { margin-top: 14px; border: 2px dashed #cfd6df; border-radius: 14px; background: #fafbfd; padding: 18px; text-align: center; }
+.drop .up { width: 40px; height: 40px; margin: 0 auto; color: var(--navy-500); display: grid; place-items: center; }
+.drop .up [data-icon] { width: 26px; height: 26px; }
+.drop .t { font-weight: 700; font-size: 14px; margin-top: 4px; }
+.drop .p { font-size: 11.5px; color: var(--muted); margin-top: 3px; }
+.file { display: inline-flex; align-items: center; gap: 8px; margin-top: 10px; padding: 6px 12px; border-radius: 9px; background: #fff; border: 1px solid var(--line); font-weight: 600; }
+.file [data-icon] { width: 15px; height: 15px; }
+.file .x { color: var(--red); }
+.go { width: 100%; margin-top: 12px; }
+.msg { margin-top: 12px; display: flex; gap: 10px; align-items: center; padding: 11px 14px; border-radius: 10px; background: #e3f3e8; border: 1px solid #bfe3cb; color: #145c32; font-weight: 600; font-size: 12.5px; }
+.msg [data-icon] { width: 18px; height: 18px; }
+.sig { margin-top: 12px; border: 1px solid #c7ebd3; border-radius: 14px; background: #f3fbf6; overflow: hidden; }
+.sig .hd { display: flex; align-items: center; gap: 10px; padding: 12px 14px; }
+.sig .hd b { font-size: 13.5px; }
+.pades { font-size: 10px; font-weight: 700; color: #fff; background: var(--sap-500); border-radius: 8px; padding: 2px 8px; }
+.sig .ok { margin-left: auto; display: flex; align-items: center; gap: 6px; color: var(--green); font-weight: 700; font-size: 12.5px; }
+.sig .ok [data-icon] { width: 15px; height: 15px; }
+.sig table.t td, .sig table.t th { padding: 7px 14px; }
+</style></head><body>
+<div class="canvas light"><div class="blob b1"></div><div class="blob b2"></div>
+<div class="win"><div class="win-bar"><i></i><i></i><i></i><div class="url"><span data-icon="lock"></span>Belge Doğrulama</div></div>
+<div class="win-body">
+  <div class="ptop"><img src="assets/smod-logo.svg" alt=""><span class="sep"></span><span class="t">Belge Doğrulama</span></div>
+  <div class="body">
+    <div class="card st">
+      <div class="i"><span data-icon="badge-check"></span></div>
+      <h3>Belge Geçerli</h3>
+      <span class="code mono">7K2M-9QXA-4TNB-H3CD</span>
+      <div style="margin-top:14px">
+        <div class="kv"><span>Belge türü</span><b>Ücret Bordrosu</b></div>
+        <div class="kv"><span>Dönem</span><b>Kasım 2026</b></div>
+        <div class="kv"><span>Düzenleyen</span><b>SMOD Bilişim A.Ş.</b></div>
+        <div class="kv"><span>Çalışan</span><b>Ay*** As***</b></div>
+      </div>
+    </div>
+    <div class="card">
+      <div class="h">Elinizdeki PDF'i doğrulayın</div>
+      <div class="sub">Size iletilen PDF dosyasını seçin; elektronik imzası kontrol edilir. Dosya saklanmaz.</div>
+      <div class="drop">
+        <div class="up"><span data-icon="file-up"></span></div>
+        <div class="t">İmzalı belgeyi buraya sürükleyin veya tıklayın</div>
+        <div class="p">PDF ve elektronik imzalı dosyalar kabul edilir</div>
+        <div class="file"><span data-icon="file-text"></span>Bordro_Kasim_2026.pdf<span class="x" data-icon="trash-2"></span></div>
+      </div>
+      <span class="btn primary lg go"><span data-icon="search"></span>Belgeyi Doğrula</span>
+      <div class="msg"><span data-icon="circle-check"></span>Seçtiğiniz dosya, bu koda kayıtlı imzalı belgenin birebir aynısıdır.</div>
+      <div class="sig">
+        <div class="hd"><b>İmza Özeti</b><span class="pades">PAdES</span><span class="ok"><span data-icon="circle-check"></span>Doğrulama başarılı</span></div>
+        <table class="t"><tr><th>#</th><th>İmzacı</th><th>Durum</th><th>Açıklama</th></tr>
+          <tr><td>1</td><td><b>AYŞE YILMAZ</b></td><td><span class="badge green">Geçerli</span></td><td>Sertifika doğrulandı</td></tr></table>
+      </div>
+    </div>
+  </div>
+</div></div></div></body></html>

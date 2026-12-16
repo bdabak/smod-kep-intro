@@ -1,0 +1,22 @@
+{
+  "name": "smod-kep-eimza-web",
+  "version": "1.0.0",
+  "private": true,
+  "description": "smod.com.tr KEP ve E-İmza Çözümleri sayfaları: içerik, görseller ve CMS aktarım önizlemesi",
+  "type": "module",
+  "scripts": {
+    "images": "node scripts/render-images.mjs",
+    "check": "node scripts/check.mjs",
+    "build": "node scripts/build.mjs",
+    "start": "node scripts/serve.mjs",
+    "all": "node scripts/render-images.mjs && node scripts/check.mjs && node scripts/build.mjs"
+  },
+  "dependencies": {
+    "gray-matter": "^4.0.3",
+    "lucide-static": "^0.460.0",
+    "marked": "^15.0.0",
+    "playwright-core": "^1.50.0",
+    "qrcode": "^1.5.4",
+    "sharp": "^0.33.5"
+  }
+}

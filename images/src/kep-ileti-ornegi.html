@@ -1,0 +1,56 @@
+<!doctype html><html lang="tr"><head><meta charset="utf-8"><meta name="size" content="1200x700"><link rel="stylesheet" href="_shared.css">
+<style>
+.mail { display: grid; grid-template-columns: 300px 1fr; height: 100%; }
+.inbox { background: #fff; border-right: 1px solid var(--line); }
+.inbox .h { padding: 14px 16px; font-weight: 700; font-size: 14px; border-bottom: 1px solid var(--line); display: flex; align-items: center; gap: 8px; }
+.inbox .h [data-icon] { width: 16px; height: 16px; color: var(--sap-600); }
+.it { padding: 12px 16px; border-bottom: 1px solid #eef1f5; font-size: 12px; }
+.it .f { display: flex; justify-content: space-between; color: var(--muted); font-size: 11px; }
+.it .s { font-weight: 650; margin-top: 3px; }
+.it.on { background: #f3f8ff; border-left: 3px solid var(--sap-500); padding-left: 13px; }
+.it .ev { color: var(--muted); }
+.view { padding: 20px 28px; overflow: hidden; }
+.meta { background: #fff; border: 1px solid var(--line); border-radius: 12px; padding: 14px 18px; font-size: 12.5px; }
+.meta .subj { font-size: 16px; font-weight: 700; margin-bottom: 8px; display: flex; align-items: center; gap: 8px; }
+.meta .ln { display: flex; gap: 8px; padding: 2px 0; }
+.meta .ln span { width: 52px; color: var(--muted); }
+.att { margin-top: 10px; display: inline-flex; align-items: center; gap: 10px; border: 1px solid var(--line); border-radius: 10px; padding: 8px 12px; background: var(--soft); }
+.att .pdf { width: 30px; height: 36px; border-radius: 5px; background: #e5483f; color: #fff; font-size: 9px; font-weight: 800; display: grid; place-items: center; }
+.att small { display: block; color: var(--muted); font-size: 11px; }
+.letter { margin-top: 14px; background: #fff; border: 1px solid var(--line); border-radius: 12px; padding: 22px 34px; font-size: 13px; line-height: 1.6; }
+.letter .lg { display: flex; justify-content: center; padding-bottom: 14px; border-bottom: 1px solid #eef1f5; margin-bottom: 14px; }
+.letter .lg img { height: 34px; }
+.letter p { margin-bottom: 10px; color: #2f3e4e; }
+.letter .sig { border-top: 1px solid #eef1f5; padding-top: 10px; margin-top: 6px; color: var(--muted); font-size: 12px; }
+.letter .sig b { display: block; color: var(--ink); font-size: 13.5px; }
+</style></head><body>
+<div class="canvas light"><div class="blob b1"></div><div class="blob b2"></div>
+<div class="win"><div class="win-bar"><i></i><i></i><i></i><div class="url"><span data-icon="lock"></span>KEP Hesabı · Gelen Kutusu</div></div>
+<div class="win-body"><div class="mail">
+  <div class="inbox">
+    <div class="h"><span data-icon="inbox"></span>Gelen Kutusu</div>
+    <div class="it ev"><div class="f"><span>HS03</span><span>10:14</span></div><div class="s">[KEP Delili] Teslim Edildi</div></div>
+    <div class="it on"><div class="f"><span>SMOD Bilişim A.Ş.</span><span>10:14</span></div><div class="s">[KEP İletisi] Kasım 2026 Ücret Bordronuz</div></div>
+    <div class="it ev"><div class="f"><span>HS03</span><span>10:14</span></div><div class="s">[KEP Delili] Kabul Edildi</div></div>
+    <div class="it"><div class="f"><span>SMOD Bilişim A.Ş.</span><span>6 Kas</span></div><div class="s">[KEP İletisi] Ekim 2026 Ücret Bordronuz</div></div>
+    <div class="it"><div class="f"><span>SMOD Bilişim A.Ş.</span><span>28 Eki</span></div><div class="s">[KEP İletisi] Yıllık İzin Planı Duyurusu</div></div>
+    <div class="it"><div class="f"><span>SMOD Bilişim A.Ş.</span><span>4 Eki</span></div><div class="s">[KEP İletisi] Eylül 2026 Ücret Bordronuz</div></div>
+  </div>
+  <div class="view">
+    <div class="meta">
+      <div class="subj">Kasım 2026 Ücret Bordronuz <span class="badge green plain">KEP İletisi</span></div>
+      <div class="ln"><span>Kimden</span>smod.bilisim@hs03.kep.tr</div>
+      <div class="ln"><span>Kime</span>ayse.aslan@hs03.kep.tr</div>
+      <div class="ln"><span>Tarih</span>05.12.2026 10:14</div>
+      <div class="att"><div class="pdf">PDF</div><div><b>Bordro_Kasim_2026.pdf</b><small>Elektronik imzalı · 84 KB</small></div><span class="badge blue plain"><span data-icon="badge-check" style="width:12px;height:12px"></span>E-imzalı</span></div>
+    </div>
+    <div class="letter">
+      <div class="lg"><img src="assets/smod-logo.svg" alt=""></div>
+      <p><b>Sayın AYŞE ASLAN,</b></p>
+      <p><b>Kasım 2026</b> dönemine ait ücret hesap pusulanız (bordronuz) ekte yer almaktadır.</p>
+      <p>İşveren tarafından Kayıtlı Elektronik Posta (KEP) üzerinden yapılan bildirimler yasal tebligat niteliği taşımaktadır. Bordronuzun KEP aracılığıyla iletilmesi, ıslak imza alınması yerine geçmektedir.</p>
+      <p>Bordronuzla ilgili soru ve görüşleriniz için İnsan Kaynakları Bölümü ile iletişime geçebilirsiniz.</p>
+      <div class="sig">Saygılarımızla<b>İnsan Kaynakları</b></div>
+    </div>
+  </div>
+</div></div></div></div></body></html>

@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>KEP ve E-İmza sayfaları · CMS aktarımı</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="preview.css">
+</head>
+<body>
+<header class="bar">
+  <img class="bar-logo" src="assets/smod-logo.svg" alt="SMOD">
+  <span class="bar-title">KEP ve E-İmza sayfaları</span>
+  <select id="page" class="bar-select" aria-label="Sayfa"></select>
+  <div class="seg" id="lang" role="group" aria-label="Dil">
+    <button type="button" data-lang="tr">TR</button>
+    <button type="button" data-lang="en">EN</button>
+  </div>
+</header>
+<div class="layout">
+  <main class="site" id="site"></main>
+  <aside class="cms" id="cms"></aside>
+</div>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

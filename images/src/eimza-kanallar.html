@@ -1,0 +1,51 @@
+<!doctype html><html lang="tr"><head><meta charset="utf-8"><meta name="size" content="1200x500"><link rel="stylesheet" href="_shared.css">
+<style>
+.wrap { width: 100%; display: grid; grid-template-columns: 220px 1fr 290px 1fr 220px 1fr 230px; align-items: stretch; }
+.wrap > .c { display: flex; flex-direction: column; height: 350px; }
+.wrap > .c > :last-child { margin: auto 0; }
+.ax { display: flex; align-items: center; justify-content: center; padding-top: 24px; color: var(--sap-300); }
+.ax [data-icon] { width: 26px; height: 26px; }
+.colh { font-size: 10.5px; letter-spacing: .1em; text-transform: uppercase; color: var(--navy-500); font-weight: 700; margin-bottom: 10px; }
+.stack { display: flex; flex-direction: column; gap: 10px; }
+.node { padding: 12px 14px; }
+.sign { padding: 18px; }
+.sign .m { display: flex; gap: 12px; align-items: center; padding: 12px; border-radius: 12px; background: var(--navy-50); margin-top: 10px; }
+.sign .m b { display: block; font-size: 13.5px; }
+.sign .m small { font-size: 11.5px; color: var(--muted); }
+.pin { display: flex; gap: 6px; margin-top: 12px; }
+.pin span { width: 26px; height: 30px; border: 1px solid var(--line); border-radius: 7px; display: grid; place-items: center; font-size: 22px; line-height: 1; color: var(--navy-800); background: #fff; }
+.doc { position: relative; background: #fff; border: 1px solid var(--line); border-radius: 12px; padding: 18px 16px; height: 240px; box-shadow: 0 18px 36px -24px rgba(11,31,58,.45); }
+.doc .ln { height: 7px; border-radius: 4px; background: #e8edf3; margin-bottom: 9px; }
+.doc .stamp { position: absolute; left: 14px; right: 14px; bottom: 14px; border: 1.5px solid #9fd9b4; background: #f2fbf5; border-radius: 10px; padding: 10px 12px; display: flex; gap: 10px; align-items: center; color: var(--green); font-size: 12px; font-weight: 700; }
+.doc .stamp small { display: block; color: var(--muted); font-weight: 500; font-size: 11px; }
+.doc img { height: 18px; margin-bottom: 14px; }
+.out .node .h { font-size: 13px; }
+.arrow { position: absolute; }
+</style></head><body>
+<div class="canvas light"><div class="blob b1"></div><div class="blob b2"></div>
+<div class="wrap">
+  <div class="c"><div class="colh">Nereden</div><div class="stack">
+    <div class="node"><div class="h"><span class="ibox"><span data-icon="monitor"></span></span>SAP GUI</div></div>
+    <div class="node"><div class="h"><span class="ibox"><span data-icon="layout-dashboard"></span></span>SAP Fiori</div></div>
+    <div class="node"><div class="h"><span class="ibox"><span data-icon="cloud"></span></span>SAP BTP</div></div>
+    <div class="node"><div class="h"><span class="ibox"><span data-icon="globe"></span></span>Web portalı</div></div>
+  </div></div>
+  <div class="ax"><span data-icon="chevron-right"></span></div>
+  <div class="c"><div class="colh">Nasıl</div><div class="node sign">
+    <div class="h"><span class="ibox navy"><span data-icon="signature"></span></span>İmzalama</div>
+    <div class="m"><span class="ibox"><span data-icon="credit-card"></span></span><div><b>E-imza kartı</b><small>Nitelikli elektronik sertifika</small></div></div>
+    <div class="m"><span class="ibox purple"><span data-icon="smartphone"></span></span><div><b>Mobil imza</b><small>Onay telefondan verilir</small></div></div>
+    <div class="m"><span class="ibox orange"><span data-icon="upload"></span></span><div><b>Harici e-imza</b><small>İmzalı belge yüklenir</small></div></div>
+    <div class="pin"><span>•</span><span>•</span><span>•</span><span>•</span><span>•</span><span>•</span><small class="muted" style="align-self:center;margin-left:6px">PIN bir kez</small></div>
+  </div></div>
+  <div class="ax"><span data-icon="chevron-right"></span></div>
+  <div class="c"><div class="colh">Sonuç</div><div class="doc"><img src="assets/smod-logo.svg" alt=""><div class="ln"></div><div class="ln" style="width:80%"></div><div class="ln"></div><div class="ln" style="width:65%"></div><div class="ln"></div><div class="ln" style="width:72%"></div>
+    <div class="stamp"><span data-icon="badge-check" style="width:22px;height:22px"></span><div>Elektronik imzalı<small>Ayşe Yılmaz · 05.12.2026</small></div></div></div></div>
+  <div class="ax"><span data-icon="chevron-right"></span></div>
+  <div class="c out"><div class="colh">Sonra</div><div class="stack">
+    <div class="node"><div class="h"><span class="ibox"><span data-icon="mail-check"></span></span>KEP ile gönderim</div></div>
+    <div class="node"><div class="h"><span class="ibox"><span data-icon="landmark"></span></span>SFTP ile bankaya</div></div>
+    <div class="node"><div class="h"><span class="ibox"><span data-icon="archive"></span></span>SAP'de saklama</div></div>
+    <div class="node"><div class="h"><span class="ibox green"><span data-icon="scan-qr-code"></span></span>Karekodla doğrulama</div></div>
+  </div></div>
+</div></div></body></html>

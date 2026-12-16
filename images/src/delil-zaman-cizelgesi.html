@@ -1,0 +1,31 @@
+<!doctype html><html lang="tr"><head><meta charset="utf-8"><meta name="size" content="1200x540"><link rel="stylesheet" href="_shared.css">
+<style>
+.box { width: 100%; }
+.msg { display: flex; align-items: center; gap: 14px; background: #fff; border: 1px solid var(--line); border-radius: 14px; padding: 14px 18px; width: 620px; margin: 0 auto 44px; box-shadow: 0 14px 30px -22px rgba(11,31,58,.4); }
+.msg .ibox { width: 40px; height: 40px; }
+.msg .t { font-weight: 700; font-size: 14.5px; }
+.msg .s { font-size: 12px; color: var(--muted); margin-top: 2px; }
+.msg .mono { font-size: 11px; color: var(--muted); margin-left: auto; text-align: right; }
+.line { position: relative; display: grid; grid-template-columns: repeat(4, 1fr); gap: 18px; }
+.line::before { content: ""; position: absolute; left: 12.5%; right: 12.5%; top: 27px; height: 3px; background: linear-gradient(90deg, var(--sap-500), #22a55a); border-radius: 2px; }
+.st { display: flex; flex-direction: column; align-items: center; text-align: center; }
+.st .c { width: 56px; height: 56px; border-radius: 50%; display: grid; place-items: center; background: #fff; border: 3px solid var(--sap-500); color: var(--sap-600); position: relative; z-index: 1; box-shadow: 0 0 0 6px rgba(255,255,255,.9); }
+.st .c [data-icon] { width: 24px; height: 24px; }
+.st.g .c { border-color: #22a55a; color: var(--green); }
+.st .n { font-weight: 700; font-size: 15px; margin-top: 14px; }
+.st .tm { font-size: 12px; color: var(--sap-600); font-weight: 650; margin-top: 4px; font-variant-numeric: tabular-nums; }
+.st.g .tm { color: var(--green); }
+.st .d { font-size: 12px; color: var(--muted); margin-top: 8px; max-width: 220px; line-height: 1.45; }
+.foot { display: flex; justify-content: center; gap: 12px; margin-top: 40px; }
+</style></head><body>
+<div class="canvas light"><div class="blob b1"></div><div class="blob b2"></div>
+<div class="box">
+  <div class="msg"><div class="ibox"><span data-icon="mail-check"></span></div><div><div class="t">Kasım 2026 Ücret Bordrosu</div><div class="s">SMOD Bilişim A.Ş. → ayse.aslan@hs03.kep.tr</div></div><div class="mono">İleti No<br>&lt;0001.7f2c9a@hs03.kep.tr&gt;</div></div>
+  <div class="line">
+    <div class="st"><div class="c"><span data-icon="send"></span></div><div class="n">Gönderildi</div><div class="tm">05.12.2026 10:14:02</div><div class="d">İleti SAP'den imzalanarak gönderildi.</div></div>
+    <div class="st"><div class="c"><span data-icon="inbox"></span></div><div class="n">Kabul</div><div class="tm">05.12.2026 10:14:05</div><div class="d">İleti KEP sistemine kabul edildi.</div></div>
+    <div class="st g"><div class="c"><span data-icon="mail-check"></span></div><div class="n">Teslim</div><div class="tm">05.12.2026 10:14:09</div><div class="d">İleti alıcının KEP hesabına teslim edildi.</div></div>
+    <div class="st g"><div class="c"><span data-icon="mail-open"></span></div><div class="n">Okundu</div><div class="tm">05.12.2026 18:32:41</div><div class="d">İleti alıcı tarafından açıldı.</div></div>
+  </div>
+  <div class="foot"><span class="chip ok"><span data-icon="shield-check"></span>Her delil zaman bilgisiyle kayıt altında</span></div>
+</div></div></body></html>

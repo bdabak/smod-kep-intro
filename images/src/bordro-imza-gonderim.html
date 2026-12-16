@@ -1,0 +1,60 @@
+<!doctype html><html lang="tr"><head><meta charset="utf-8"><meta name="size" content="1200x740"><link rel="stylesheet" href="_shared.css">
+<style>
+.mine { display: inline-flex; align-items: center; gap: 6px; font-size: 11.5px; color: var(--green); font-weight: 600; }
+.mine .av { width: 20px; height: 20px; font-size: 9px; background: #188a42; color: #fff; }
+.prog { border: 1px solid var(--line); border-left: 3px solid var(--sap-500); border-radius: 10px; background: #fff; padding: 14px 16px; margin-bottom: 12px; }
+.prog .h { display: flex; align-items: center; gap: 8px; font-weight: 700; font-size: 14px; }
+.prog .h [data-icon] { width: 16px; height: 16px; color: var(--sap-600); }
+.prog .cnt { margin-left: auto; font-size: 20px; font-weight: 700; }
+.prog .cnt span { font-size: 12px; color: var(--muted); font-weight: 500; }
+.stp { display: grid; grid-template-columns: repeat(4, 1fr); gap: 10px; margin-top: 10px; }
+.stp div { background: var(--soft); border-radius: 8px; padding: 7px 10px; display: flex; align-items: center; gap: 8px; font-size: 12px; }
+.stp div b { margin-left: auto; }
+.stp [data-icon] { width: 16px; height: 16px; color: #fff; background: #22a55a; border-radius: 50%; padding: 2px; }
+.stp .w [data-icon] { background: var(--sap-500); }
+.cur { font-size: 11.5px; color: var(--muted); margin-top: 8px; }
+.kep { font-size: 11px; text-align: center; line-height: 1.3; }
+.kep [data-icon] { width: 12px; height: 12px; color: var(--sap-600); vertical-align: -2px; }
+</style></head><body>
+<div class="canvas light"><div class="blob b1"></div><div class="blob b2"></div>
+<div class="win"><div class="win-bar"><i></i><i></i><i></i><div class="url"><span data-icon="lock"></span>KEP Bordro Gönderimleri</div></div>
+<div class="win-body">
+  <div class="app-head">
+    <div class="app-ico"><span data-icon="users-round"></span></div>
+    <div><div class="crumb">Gönderimler / Kasım 2026 Bordrosu / <span>Grup 2</span></div>
+      <div class="app-title">Grup 2 <span class="mine"><span class="av">AY</span>Siz işliyorsunuz</span></div>
+      <div class="app-sub">Ankara Bölge · 124 ileti · 56 bekliyor</div></div>
+    <div class="spacer"></div>
+    <span class="chip live">Canlı</span>
+    <span class="btn"><span data-icon="key-round"></span>PIN oturumunu kapat</span>
+    <span class="btn"><span data-icon="lock-open"></span>Grubu bırak</span>
+  </div>
+  <div class="pad" style="padding-top:14px">
+    <div class="row" style="margin-bottom:12px">
+      <span class="chip">Tümü <b>124</b></span><span class="chip on">Bekleyen <b>56</b></span><span class="chip">Hatalı <b>2</b></span><span class="chip">Gönderimde <b>4</b></span><span class="chip">Gönderildi <b>62</b></span>
+      <div class="spacer"></div>
+      <span class="btn primary" style="opacity:.55"><span data-icon="signature"></span>Gönderimi başlat (56)</span>
+      <span class="btn"><span data-icon="send"></span>Gönderimi tekrar dene (2)</span>
+    </div>
+    <div class="prog">
+      <div class="h"><span data-icon="refresh-cw"></span>İmza ve gönderim <span class="badge blue plain">Çalışıyor</span><span class="cnt">18<span> / 56</span></span><span class="btn out-red" style="margin-left:10px"><span data-icon="circle-stop"></span>Durdur</span></div>
+      <div class="bar" style="margin-top:10px"><span class="b" style="width:32%"></span></div>
+      <div class="cur">Zeynep Arslan: KEP iletisi imzalanıyor</div>
+      <div class="stp">
+        <div><span data-icon="check"></span>Bordro imzası<b>19</b></div>
+        <div><span data-icon="check"></span>KEP iletisi<b>19</b></div>
+        <div><span data-icon="check"></span>İleti imzası<b>18</b></div>
+        <div class="w"><span data-icon="send"></span>Gönderime hazır<b>18</b></div>
+      </div>
+    </div>
+    <table class="t">
+      <tr><th>Çalışan</th><th>KEP Adresi</th><th>Adımlar</th><th style="text-align:center">Gönderim</th><th>Durum</th></tr>
+      <tr><td><div class="who"><span class="av c1">ED</span><span class="n">Emre Doğan</span><small>(10231)</small></div></td><td class="muted">emre.dogan@hs03.kep.tr</td><td><span class="steps"><i class="d"></i><i class="d"></i><i class="d"></i><i class="d"></i><i class="s"></i></span></td><td class="kep">KEPBATCH<br><span class="muted">05.12.2026 10:14</span> <span data-icon="mail"></span></td><td class="ok-t">Gönderildi</td></tr>
+      <tr><td><div class="who"><span class="av c2">ŞK</span><span class="n">Şule Kaya</span><small>(10232)</small></div></td><td class="muted">sule.kaya@hs03.kep.tr</td><td><span class="steps"><i class="d"></i><i class="d"></i><i class="d"></i><i class="d"></i><i class="s"></i></span></td><td class="kep">KEPBATCH<br><span class="muted">05.12.2026 10:14</span> <span data-icon="mail"></span></td><td class="ok-t">Gönderildi</td></tr>
+      <tr><td><div class="who"><span class="av c3">ZA</span><span class="n">Zeynep Arslan</span><small>(10235)</small></div></td><td class="muted">zeynep.arslan@hs03.kep.tr</td><td><span class="steps"><i class="d"></i><i class="d"></i><i class="w"></i><i></i><i></i></span></td><td class="kep muted">–</td><td style="color:var(--sap-600);font-weight:600">İmzalanıyor</td></tr>
+      <tr><td><div class="who"><span class="av c4">BÖ</span><span class="n">Burak Öztürk</span><small>(10238)</small></div></td><td class="muted">burak.ozturk@hs03.kep.tr</td><td><span class="steps"><i class="d"></i><i></i><i></i><i></i><i></i></span></td><td class="kep muted">–</td><td class="muted">Bekleyen</td></tr>
+      <tr><td><div class="who"><span class="av c5">MŞ</span><span class="n">Merve Şahin</span><small>(10240)</small></div></td><td class="muted">merve.sahin@hs03.kep.tr</td><td><span class="steps"><i class="d"></i><i class="d"></i><i class="d"></i><i class="d"></i><i class="e"></i></span></td><td class="kep muted">–</td><td class="err-t">Alıcı KEP hesabı pasif</td></tr>
+      <tr><td><div class="who"><span class="av c6">CY</span><span class="n">Can Yıldız</span><small>(10242)</small></div></td><td class="muted">can.yildiz@hs03.kep.tr</td><td><span class="steps"><i class="d"></i><i></i><i></i><i></i><i></i></span></td><td class="kep muted">–</td><td class="muted">Bekleyen</td></tr>
+    </table>
+  </div>
+</div></div></div></body></html>

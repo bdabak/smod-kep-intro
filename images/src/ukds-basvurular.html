@@ -1,0 +1,39 @@
+<!doctype html><html lang="tr"><head><meta charset="utf-8"><meta name="size" content="1200x700"><link rel="stylesheet" href="_shared.css">
+<style>
+.seg { display: inline-flex; border: 1px solid var(--sap-600); border-radius: 8px; overflow: hidden; }
+.seg span { padding: 6px 14px; font-size: 12px; font-weight: 600; color: var(--sap-600); }
+.seg span.on { background: var(--sap-600); color: #fff; }
+.kpis { display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px; margin-bottom: 14px; }
+.num { display: inline-block; font-size: 11px; font-weight: 700; padding: 2px 8px; border-radius: 6px; background: var(--soft); }
+</style></head><body>
+<div class="canvas light"><div class="blob b1"></div><div class="blob b2"></div>
+<div class="win"><div class="win-bar"><i></i><i></i><i></i><div class="url"><span data-icon="lock"></span>KEP Hesap İşlemleri</div></div>
+<div class="win-body">
+  <div class="app-head">
+    <div class="app-ico"><span data-icon="user-round-plus"></span></div>
+    <div><div class="app-title">KEP Hesabı Başvuruları</div><div class="app-sub">KEP adresi olmayan çalışanlar için uzaktan kimlik doğrulamayla başvuru ve takip</div></div>
+    <div class="spacer"></div>
+    <div class="seg"><span class="on">Hesap Açma</span><span>Hesap Kapatma</span></div>
+  </div>
+  <div class="pad">
+    <div class="kpis">
+      <div class="kpi"><div class="l"><span data-icon="file-plus"></span>Başvuru yapılacak</div><div class="v">18</div><div class="s">yeni başvuru bekliyor</div></div>
+      <div class="kpi navy"><div class="l"><span data-icon="mail"></span>Bilgi aşamasında</div><div class="v">4</div><div class="s">SMS ve e-posta gönderildi</div></div>
+      <div class="kpi orange"><div class="l"><span data-icon="clock"></span>Beklemede</div><div class="v">2</div><div class="s">e-Devlet onayı bekleniyor</div></div>
+      <div class="kpi green"><div class="l"><span data-icon="save"></span>Kaydedilecek</div><div class="v">2</div><div class="s">hesap açıldı, adres kaydedilecek</div></div>
+    </div>
+    <div class="row" style="margin-bottom:12px">
+      <span class="chip on">Tümü <b>29</b></span><span class="chip">Başvuru yapılacak <b>18</b></span><span class="chip">Bilgi aşamasında <b>4</b></span><span class="chip">Onay bekliyor <b>1</b></span><span class="chip">Kaydedilecek <b>2</b></span>
+      <div class="spacer"></div>
+      <span class="btn primary"><span data-icon="save"></span>KEP adresini kaydet (2)</span>
+    </div>
+    <table class="t">
+      <tr><th style="width:26px"></th><th>Çalışan</th><th>İletişim Bilgileri</th><th>Başvuru</th><th>Durum</th><th>KEP Adresi</th></tr>
+      <tr class="sel"><td><span class="cb on"></span></td><td><div class="who"><span class="av c1">AK</span><div><div class="n">Ahmet Koç <small>(20021)</small></div><small>SMOD Lojistik A.Ş.</small></div></div></td><td class="small">5614837508<br><span class="muted">ahmet.koc@ornek.com</span></td><td><span class="num">131</span><div class="small muted">10.11.2026 10:20</div></td><td><span class="badge blue">Açıldı</span></td><td class="small">ahmet.koc.021@hs03.kep.tr</td></tr>
+      <tr class="sel"><td><span class="cb on"></span></td><td><div class="who"><span class="av c2">ZK</span><div><div class="n">Zeynep Korkmaz <small>(20009)</small></div><small>SMOD Lojistik A.Ş.</small></div></div></td><td class="small">5784391295<br><span class="muted">zeynep.korkmaz@ornek.com</span></td><td><span class="num">125</span><div class="small muted">04.11.2026 10:14</div></td><td><span class="badge blue">Açıldı</span></td><td class="small">zeynep.korkmaz.009@hs03.kep.tr</td></tr>
+      <tr><td><span class="cb"></span></td><td><div class="who"><span class="av c3">AA</span><div><div class="n">Ayşe Arslan <small>(20003)</small></div><small>SMOD Bilişim A.Ş.</small></div></div></td><td class="small">5380075535<br><span class="muted">ayse.arslan@ornek.com</span></td><td><span class="num">122</span><div class="small muted">01.11.2026 10:11</div></td><td><span class="badge gray">Bilgi gönderildi</span></td><td class="muted">–</td></tr>
+      <tr><td><span class="cb"></span></td><td><div class="who"><span class="av c4">BD</span><div><div class="n">Burak Doğan <small>(20053)</small></div><small>SMOD Danışmanlık A.Ş.</small></div></div></td><td class="small">5388746982<br><span class="muted">burak.dogan@ornek.com</span></td><td><span class="num">202</span><div class="small muted">30.11.2026 09:28</div></td><td><span class="badge orange">Onay bekliyor</span></td><td class="muted">–</td></tr>
+      <tr><td><span class="cb"></span></td><td><div class="who"><span class="av c5">KG</span><div><div class="n">Kerem Güneş <small>(20057)</small></div><small>SMOD Lojistik A.Ş.</small></div></div></td><td class="small">5321696323<br><span class="muted">kerem.gunes@ornek.com</span></td><td class="muted">–</td><td><span class="badge gray">Başvuru yok</span></td><td class="muted">–</td></tr>
+    </table>
+  </div>
+</div></div></div></body></html>

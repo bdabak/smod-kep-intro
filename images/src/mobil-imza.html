@@ -1,0 +1,60 @@
+<!doctype html><html lang="tr"><head><meta charset="utf-8"><meta name="size" content="1200x700"><link rel="stylesheet" href="_shared.css">
+<style>
+.wrap { display: flex; align-items: center; gap: 70px; }
+.side { width: 380px; }
+.side .label-up { margin-bottom: 10px; }
+.side h2 { font-size: 26px; line-height: 1.25; color: var(--navy-900); }
+.st { display: flex; gap: 12px; margin-top: 18px; align-items: flex-start; }
+.st .n { width: 26px; height: 26px; border-radius: 50%; background: var(--sap-500); color: #fff; font-weight: 700; font-size: 12px; display: grid; place-items: center; flex: none; }
+.st b { display: block; font-size: 14px; }
+.st small { font-size: 12.5px; color: var(--muted); }
+.phones { display: flex; gap: 26px; align-items: center; }
+.pg { padding: 6px 16px 16px; display: flex; flex-direction: column; gap: 12px; flex: 1; }
+.fld { font-size: 11px; color: var(--muted); font-weight: 600; margin-bottom: 4px; }
+.inp { height: 38px; border: 1px solid #d7dee7; border-radius: 10px; background: #fff; display: flex; align-items: center; padding: 0 12px; font-size: 13px; }
+.sel { justify-content: space-between; }
+.sel [data-icon] { width: 14px; height: 14px; color: var(--muted); }
+.ops div { padding: 9px 12px; font-size: 12.5px; border-bottom: 1px solid #eef1f5; }
+.ops div:last-child { border: 0; }
+.ops .on { background: var(--sap-50); color: var(--sap-600); font-weight: 650; }
+.sim { margin: auto 0; text-align: center; }
+.sim .ic { width: 52px; height: 52px; border-radius: 16px; background: var(--purple-bg); color: var(--purple); display: grid; place-items: center; margin: 0 auto 12px; }
+.sim .ic [data-icon] { width: 26px; height: 26px; }
+.sim .t { font-weight: 750; font-size: 16px; }
+.sim .d { font-size: 12px; color: var(--muted); margin-top: 6px; line-height: 1.5; }
+.sim .box { margin-top: 14px; text-align: left; }
+.btns { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin-top: 16px; }
+.hdr { display: flex; align-items: center; gap: 10px; padding: 4px 16px 12px; border-bottom: 1px solid #e6ebf1; background: #fff; }
+.hdr img { height: 18px; }
+.hdr span { font-size: 12px; font-weight: 700; color: var(--navy-800); margin-left: auto; }
+</style></head><body>
+<div class="canvas light"><div class="blob b1"></div><div class="blob b2"></div>
+<div class="wrap">
+  <div class="side">
+    <div class="label-up">Mobil imza</div>
+    <h2>Kart takmadan, telefondan imza</h2>
+    <div class="st"><span class="n">1</span><div><b>Numara ve operatör</b><small>Kullanıcı telefon numarasını girer, operatörünü seçer.</small></div></div>
+    <div class="st"><span class="n">2</span><div><b>Telefonda onay</b><small>İmza talebi telefona gelir, kullanıcı PIN ile onaylar.</small></div></div>
+    <div class="st"><span class="n">3</span><div><b>İmzalı belge</b><small>Belge imzalanır ve ilgili kayda eklenir.</small></div></div>
+  </div>
+  <div class="phones">
+    <div class="phone"><div class="scr"><div class="notch"></div><div class="status"><span>09:41</span><span class="ic"><span></span><span></span></span></div>
+      <div class="hdr"><img src="assets/smod-logo.svg" alt=""><span>Mutabakat Portalı</span></div>
+      <div class="pg">
+        <div class="m-card"><div class="m-label">İmzalanacak belge</div><div style="font-weight:700;margin-top:4px">Mutabakat Formu</div><div class="small muted">30 Kasım 2026 · Örnek Tedarik A.Ş.</div></div>
+        <div><div class="fld">Telefon numarası</div><div class="inp">0532 000 00 00</div></div>
+        <div><div class="fld">Operatör</div><div class="inp sel">Operatörünüzü seçin<span data-icon="chevron-down"></span></div>
+          <div class="m-card ops" style="padding:0;margin-top:6px"><div>Operatör A</div><div class="on">Operatör B</div><div>Operatör C</div></div></div>
+        <div class="btn primary lg" style="margin-top:auto"><span data-icon="smartphone"></span>Mobil imzala</div>
+      </div></div></div>
+    <div class="phone"><div class="scr"><div class="notch"></div><div class="status"><span>09:41</span><span class="ic"><span></span><span></span></span></div>
+      <div class="pg"><div class="sim">
+        <div class="ic"><span data-icon="shield-check"></span></div>
+        <div class="t">Mobil İmza Talebi</div>
+        <div class="d">Aşağıdaki belgeyi imzalamak için<br>mobil imza PIN kodunuzu girin.</div>
+        <div class="m-card box"><div class="kv"><span>Talep eden</span><b>SMOD Bilişim A.Ş.</b></div><div class="kv"><span>Belge</span><b>Mutabakat Formu</b></div><div class="kv"><span>Doğrulama</span><b class="mono">7F3A-21</b></div></div>
+        <div class="inp" style="margin-top:14px;justify-content:center;letter-spacing:6px;font-size:18px">••••••</div>
+        <div class="btns"><span class="btn lg">İptal</span><span class="btn green lg">Onayla</span></div>
+      </div></div></div></div>
+  </div>
+</div></div></body></html>

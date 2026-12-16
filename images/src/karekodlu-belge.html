@@ -1,0 +1,61 @@
+<!doctype html><html lang="tr"><head><meta charset="utf-8"><meta name="size" content="1200x700"><link rel="stylesheet" href="_shared.css">
+<style>
+.wrap { display: flex; align-items: center; gap: 0; }
+.paper { width: 750px; height: 560px; background: #fff; border-radius: 6px; padding: 30px 32px; position: relative;
+  box-shadow: 0 34px 70px -24px rgba(11, 31, 58, .38), 0 0 0 1px rgba(11, 31, 58, .07); font-size: 10.5px; }
+.top { display: flex; align-items: center; }
+.top img { height: 26px; }
+.top .tt { margin-left: auto; margin-right: auto; font-size: 14px; font-weight: 800; letter-spacing: .02em; padding-right: 90px; }
+.g3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; margin-top: 18px; }
+table.p { width: 100%; border-collapse: collapse; }
+.p td, .p th { border: 1px solid #9aa3ad; padding: 4px 6px; height: 21px; }
+.p th { background: #eceff3; text-align: left; font-weight: 700; }
+.p td.r, .p th.r { text-align: right; }
+.p tr.sum td { background: #eceff3; font-weight: 700; }
+.p tr.e td { height: 58px; }
+.tot { display: grid; grid-template-columns: 270px 1fr; gap: 16px; margin-top: 12px; align-items: start; }
+.p tr.net td { background: var(--sap-700); color: #fff; font-weight: 700; }
+.p tr.net td.r { background: #fff; color: var(--ink); }
+.msg { font-size: 11px; padding-top: 4px; }
+.qr { position: absolute; right: 26px; bottom: 22px; width: 118px; text-align: center; font-size: 8.5px; line-height: 1.35; color: #3a4654;
+  padding: 8px; border-radius: 8px; outline: 2.5px solid var(--sap-500); outline-offset: 3px; }
+.qr [data-qr] { display: block; width: 84px; height: 84px; margin: 0 auto 5px; }
+.qr [data-qr] svg { width: 100%; height: 100%; }
+.zoom { width: 320px; margin-left: -18px; z-index: 2; }
+.zc { background: #fff; border-radius: 20px; padding: 22px; box-shadow: 0 30px 60px -22px rgba(11, 31, 58, .45), 0 0 0 1px rgba(11, 31, 58, .06); }
+.zc [data-qr] { display: block; width: 180px; height: 180px; margin: 0 auto; }
+.zc [data-qr] svg { width: 100%; height: 100%; }
+.zc .sig { display: flex; align-items: center; justify-content: center; gap: 6px; margin-top: 12px; font-weight: 700; color: var(--green); font-size: 13px; }
+.zc .sig [data-icon] { width: 16px; height: 16px; }
+.zc .code { margin-top: 8px; text-align: center; font-size: 15px; font-weight: 700; letter-spacing: .04em; color: var(--navy-900); }
+.zc .hint { margin-top: 14px; display: flex; gap: 10px; align-items: center; font-size: 12px; color: var(--muted); padding-top: 14px; border-top: 1px solid var(--line); }
+.zc .hint .ibox { width: 32px; height: 32px; }
+</style></head><body>
+<div class="canvas light"><div class="blob b1"></div><div class="blob b2"></div>
+<div class="wrap">
+  <div class="paper">
+    <div class="top"><img src="assets/smod-logo.svg" alt=""><div class="tt">KASIM 2026 DÖNEMİ BORDRO ZARFI</div></div>
+    <div class="g3">
+      <table class="p"><tr><th>Sicil No</th><td>00010001</td></tr><tr><th>Adı Soyadı</th><td>AYŞE ASLAN</td></tr><tr><th>Görevi</th><td>Uzman</td></tr></table>
+      <table class="p"><tr><th>İşyeri</th><td>Merkez</td></tr><tr><th>Dönem</th><td>Kasım 2026</td></tr><tr><th>Çalışma Günü</th><td>30</td></tr></table>
+      <table class="p"><tr><th>Şirket</th><td>SMOD Bilişim A.Ş.</td></tr><tr><th>Bölüm</th><td>Finans</td></tr><tr><th>Ödeme</th><td>Banka</td></tr></table>
+    </div>
+    <div class="g3">
+      <table class="p"><tr><th>Kazançlar</th><th class="r">Tutar</th></tr><tr><td>Normal Çalışma</td><td class="r">39.433,33</td></tr><tr><td>Hafta Tatili</td><td class="r">6.066,67</td></tr><tr><td>Fazla Mesai %50</td><td class="r">1.968,75</td></tr><tr class="e"><td></td><td></td></tr><tr class="sum"><td>Toplam</td><td class="r">47.468,75</td></tr></table>
+      <table class="p"><tr><th>Yasal Kesintiler</th><th class="r">Tutar</th></tr><tr><td>SGK İşçi Payı</td><td class="r">6.645,63</td></tr><tr><td>İşsizlik İşçi Payı</td><td class="r">474,69</td></tr><tr><td>Gelir Vergisi</td><td class="r">6.052,26</td></tr><tr><td>Damga Vergisi</td><td class="r">154,34</td></tr><tr class="e" style="height:37px"><td style="height:37px"></td><td></td></tr><tr class="sum"><td>Toplam</td><td class="r">13.326,92</td></tr></table>
+      <table class="p"><tr><th>Ek Ödemeler</th><th class="r">Tutar</th></tr><tr><td>Yemek Yardımı</td><td class="r">0,00</td></tr><tr class="e"><td style="height:79px"></td><td></td></tr><tr class="sum"><td>Toplam</td><td class="r">0,00</td></tr></table>
+    </div>
+    <div class="tot">
+      <table class="p"><tr><th>BRÜT ÖDEMELER</th><td class="r">47.468,75</td></tr><tr><th>KESİNTİLER</th><td class="r">13.326,92</td></tr><tr class="net"><td>NET ÖDENEN</td><td class="r"><b>34.141,83</b></td></tr></table>
+      <div class="msg"><b>KASIM 2026</b> dönemine ait <b>34.141,83 TL</b> hesabıma transfer edilmiştir.</div>
+    </div>
+    <div class="qr"><span data-qr="https://smod.com.tr/tr/cozumler/cozumlerimiz/belge-dogrulama"></span>Elektronik imzalanmıştır<br><span class="mono">7K2M-9QXA-4TNB-H3CD</span></div>
+  </div>
+  <div class="zoom"><div class="zc">
+    <span data-qr="https://smod.com.tr/tr/cozumler/cozumlerimiz/belge-dogrulama"></span>
+    <div class="sig"><span data-icon="badge-check"></span>Elektronik imzalanmıştır</div>
+    <div class="code mono">7K2M-9QXA-4TNB-H3CD</div>
+    <div class="hint"><div class="ibox"><span data-icon="scan-qr-code"></span></div><div>Telefon kamerasıyla okutun, doğrulama sayfası açılsın.</div></div>
+  </div></div>
+</div>
+</div></body></html>
